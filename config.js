@@ -17,15 +17,15 @@ window.REVENIRE = {
   venueAddress: "",
   mapUrl: "",
   /* The batch and family photo albums are private on purpose: do not put their links here. */
-  listAsOf: "15 November 2026",
+  listAsOf: "28 November 2026",
 
-  /* Names only, from the RSVP sheet column "19&20" = Y. No other details. */
+  /* Names only, from "Attending_53rd Reunion.xlsx" column "19&20 (Y/N)" = Y (not the "Not Confirmed" ones). No other details. */
   coming: [
     "Abhinav Chandran","Abna P K","Aishwarya Raj","Akhil M Velayudhan","Ali Shabith","Ambika Premarajan",
     "Ameena Shagal S","Anjana C","Annie Joseph","Arun Nirmal","Arun Radhakrishnan","Arun Vadakkumpat",
     "Arunnath K","Aswathi P K","Aswin P","Athira R","Ben Xavier","Bijin Joseph","Dan Kuriakose",
     "Deepika T M","Dhyana","Dinnu Gopal","Dinsha","Drishya Dinesh","Greeshma P R","Gulam Muhammed Shafeeq",
-    "Habeeba C","Indu","Jabin Ashraf T P","Jamshad","Jannat Jalal","Jaseem Sajjad K","Jasir","Jassim K P",
+    "Habeeba C","Indu","Jabin Ashraf T P","Jamshad","Jaseem Sajjad K","Jasir","Jassim K P",
     "Jithin Raj","Juhina","Jyothis Merry","Kaleem Ahmed","Manish","Manjima","Mohamed Mansoof K",
     "Mohammed Muhsin","Mohammed Nihad","Muhsina","Najla","Naseef","Neethu N T","Neethu Santosh","Nesva",
     "Netha Hussain","Nikitha Ahamed","Nikitha N K","Nimisha P V","Nithya","Ramsiya E V","Sai Krishnan",
