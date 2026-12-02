@@ -190,8 +190,6 @@ details[open] > summary { margin-bottom: 10px; }
 
         <section id="sendBox" style="display:flex;flex-direction:column;gap:10px">
           <h2>Send your names</h2>
-          <label class="muted" for="myName">Your name (so Netha knows who sent it)</label>
-          <input class="search" id="myName" type="text" autocomplete="name" placeholder="Your name">
           <div class="row">
             <button type="button" class="btn primary" id="sendBtn">Send to Netha</button>
             <button type="button" class="btn" id="waBtn">Send on WhatsApp</button>
@@ -420,8 +418,7 @@ details[open] > summary { margin-bottom: 10px; }
   // send
   function listText() {
     const rows = [...tags.entries()].filter(([, t]) => t && isPerson(t.slug)).sort((a, b) => a[0] - b[0]).map(([n, t]) => `${n}: ${people.get(t.slug).name}`);
-    let who = ""; try { who = ($("myName").value || "").trim(); } catch {}
-    return rows.length ? `Batch 53 who's who${who ? " from " + who : ""} (${rows.length} of ${D.faces.length} faces)\n` + rows.join("\n") : "";
+    return rows.length ? `Batch 53 who's who (${rows.length} of ${D.faces.length} faces)\n` + rows.join("\n") : "";
   }
   function showList(txt) { const ta = $("listOut"); ta.hidden = false; ta.value = txt; ta.focus(); ta.select(); }
   async function send() {
@@ -435,8 +432,6 @@ details[open] > summary { margin-bottom: 10px; }
     const txt = listText(); if (!txt) { toast("Name at least one face first"); return; }
     try { await navigator.clipboard.writeText(txt); toast("List copied. Paste it in a message to Netha."); } catch { showList(txt); toast("Select the text in the box and copy it"); }
   };
-  try { $("myName").value = localStorage.getItem(LSN) || ""; } catch {}
-  $("myName").addEventListener("change", () => { try { localStorage.setItem(LSN, $("myName").value.trim()); } catch {} });
 
   // ---------- render ----------
   function render() {
