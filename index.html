@@ -103,6 +103,7 @@ a.face:hover span{color:var(--trace)}
     <a class="brand" href="#top">REVENIRE</a>
     <nav class="nav" aria-label="Sections">
       <a class="opt" href="#moments">Moments</a>
+      <a class="opt" href="#convocation">Convocation</a>
       <a class="opt" href="#coming">Who's coming</a>
       <a href="slambook.html">Slam book</a>
       <a class="opt" href="#programme">Programme</a>
@@ -142,6 +143,33 @@ a.face:hover span{color:var(--trace)}
       </div>
       <div class="mosaic" id="mosaic"></div>
     </div>
+  </section>
+
+  <section class="block band band-teal" id="convocation">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec">Convocation</h2>
+        <p>The day we took our degrees: Batch 53, 2009 to 2015, Calicut Medical College.</p>
+      </div>
+      <div class="video" id="convo-video">
+        <button type="button" class="video-play" id="convo-play" aria-label="Play the convocation video">
+          <img src="https://i.ytimg.com/vi/DbWH4LcJr0U/maxresdefault.jpg" width="1280" height="720" loading="lazy" alt="">
+          <span class="video-btn" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="video-note"><a href="https://www.youtube.com/watch?v=DbWH4LcJr0U" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+    <script>
+      document.getElementById("convo-play").addEventListener("click", function () {
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/DbWH4LcJr0U?autoplay=1&rel=0";
+        f.title = "Convocation 53rd batch (2009-2015), Calicut Medical College";
+        f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        f.allowFullscreen = true;
+        var box = document.getElementById("convo-video"); box.textContent = ""; box.appendChild(f);
+      });
+    </script>
   </section>
 
   <section class="block band band-crimson" id="coming">
