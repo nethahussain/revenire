@@ -48,7 +48,7 @@ window.REVENIRE = {
     "Neethu Santosh": "Neethu Santhosh", "Dan Kuriakose": "Dan Faustino Kuriakose", "Indu": "Indu V P",
     "Kaleem Ahmed": "Kaleem Ahammed", "Mohammed Muhsin": "Mohamed Muhsin K", "Nikitha Ahamed": "Nikitha K Ahamed",
     "Syam": "Syam S Kumar", "Vaishak V K": "Vaisakh V K",
-    "Jannat Jalal": "Jannath", "Naseef": "Muhammed Nasweef M", "Shaheen": "Muhammed Shaheen V K", "Sruthin M": "Sruthin S Valsan",
+    "Jannat Jalal": "Jannath", "Naseef": "Muhammed Nasweef M", "Shaheen": "Muhammed Shaheen V K", "Sruthin M": "Sruthin S Valsan", "Shruthi S Jayaraj": "Shruthi Jayaraj",
     "Jithin Devdas": "Jithin Devadas N K", "Swathi": "Swathy Krishnan"
   },
 

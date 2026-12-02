@@ -83,6 +83,7 @@
   .ptext{font-size:17px;gap:14px}
   .pnav{flex-direction:column;gap:14px}
 }
+.pcol{display:grid;gap:36px;min-width:0}
 .auto{max-width:62ch;display:grid;gap:18px}
 .auto-note{font-size:15px;color:var(--muted);border-left:3px solid var(--brass);padding-left:14px}
 .auto dl{margin:0;display:grid;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -142,8 +143,8 @@
     const box = p.portrait || p.photos[0];
     const cover = box ? `<div class="clip">${R.crop(p, box, 'crop', p.portrait ? 'Slam book photo of ' + p.name : 'Photo')}</div>` : '';
     const badge = (p.portrait && !R.cartoon(p.slug)) ? '' : R.avatar(p.name, p.slug, 60);
-    const first = p.autograph ? (p.autograph.nickname ? `“${p.autograph.nickname}” · from the autograph form` : 'From the autograph form')
-                              : (p.text[0] || '').split(/(?<=[.!?])\s/)[0];
+    const first = p.text.length ? p.text[0].split(/(?<=[.!?])\s/)[0]
+                : p.autograph.nickname ? `“${p.autograph.nickname}” · from the autograph form` : 'From the autograph form';
     return `<a class="pcard" href="#${p.slug}" data-l="${p.name[0].toUpperCase()}"><div class="ph">${cover}${badge}</div><div class="t${badge ? '' : ' nob'}"><strong>${R.esc(p.name)}</strong><small>${R.esc(first)}</small></div></a>`;
   }
   function renderGrid(){
@@ -160,7 +161,7 @@
   function autographHTML(p){
     const a = p.autograph;
     return `<div class="auto">
-      <p class="auto-note">This page was lost from our copy of <em>Visage</em>. These are ${R.esc(p.name.split(' ')[0])}'s own answers from the 2015 autograph form.</p>
+      <p class="auto-note">${p.text.length ? `And in ${R.esc(p.name.split(' ')[0])}'s own words, from the 2015 autograph form:` : `This page was lost from our copy of <em>Visage</em>. These are ${R.esc(p.name.split(' ')[0])}'s own answers from the 2015 autograph form.`}</p>
       <dl>${FIELDS.filter(([k]) => a[k]).map(([k, l]) => `<div><dt>${l}</dt><dd>${R.esc(a[k])}</dd></div>`).join('')}</dl>
     </div>`;
   }
@@ -182,7 +183,7 @@
         </div>
       </div>
       <div class="pbody">
-        ${p.autograph ? autographHTML(p) : `<div class="ptext">${p.text.map(t => `<p>${R.esc(t)}</p>`).join('')}</div>`}
+        <div class="pcol">${p.text.length ? `<div class="ptext">${p.text.map(t => `<p>${R.esc(t)}</p>`).join('')}</div>` : ''}${p.autograph ? autographHTML(p) : ''}</div>
         <div class="pphotos">${p.photos.map((b,j) => `<button type="button" data-j="${j}" aria-label="Open photo ${j+1}">${R.crop(p, b)}</button>`).join('')}</div>
       </div>
       <p class="privacy">Is something on this page you would rather not have online? Tell the organisers and we will take it down.</p>

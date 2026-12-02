@@ -4,7 +4,10 @@
 
   /* Pages rebuilt from the autograph form join the slam book in alphabetical order. */
   if (window.SLAMBOOK && window.AUTOGRAPH) {
-    window.AUTOGRAPH.forEach(a => window.SLAMBOOK.push(Object.assign({ text: [], photos: [], kid: null }, a)));
+    window.AUTOGRAPH.forEach(a => {
+      const p = window.SLAMBOOK.find(q => q.slug === a.slug);   // the scanned page was found later: keep both
+      if (p) p.autograph = a.autograph; else window.SLAMBOOK.push(Object.assign({ text: [], photos: [], kid: null }, a));
+    });
     window.SLAMBOOK.sort((a, b) => a.name.localeCompare(b.name));
     window.AUTOGRAPH = null;
   }
