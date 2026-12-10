@@ -17,14 +17,14 @@ window.REVENIRE = {
   venueAddress: "",
   mapUrl: "",
   /* The batch and family photo albums are private on purpose: do not put their links here. */
-  listAsOf: "28 November 2026 (final list)",
+  listAsOf: "10 December 2026 (final list)",
 
-  /* Names only, from "Revenire  53 Final.docx" (the organisers' final list of batchmates attending). No other details. */
+  /* Names only: batchmates from the organisers' "Final Family list of Attendees - REVENIRE 53" sheet (column A). Spouses and children are never listed. */
   coming: [
-    "Abhinav Chandran","Abna P K","Aishwarya Raj","Akhil M Velayudhan","Ali Shabith","Ambika Premarajan",
-    "Ameena Shagal S","Anjana C","Annie Joseph","Anupama Ramachandran","Archana Della Thomas","Arun M",
-    "Arun Nirmal","Arun Radhakrishnan","Arun Vadakkumpat","Arunnath K","Aswathi P K","Aswin P","Athira R",
-    "Ben Xavier","Bijin Joseph","Dan Kuriakose","Deepika T M","Dhyana","Dinnu Gopal","Dinsha",
+    "Abhinav Chandran","Abna P K","Aishwarya Raj","Akhil M Velayudhan","Akhil Raghavan","Ali Shabith",
+    "Ambika Premarajan","Anjali P U","Anjana C","Annie Joseph","Anupama Ramachandran","Archana Della Thomas",
+    "Arun Nirmal","Arun Radhakrishnan","Arun Vadakkumpat","Arunnath K","Aswathi P K","Aswin K","Aswin P",
+    "Athira R","Ben Xavier","Bijin Joseph","Dan Kuriakose","Deepika T M","Dhyana","Dinnu Gopal","Dinsha",
     "Drishya Dinesh","Emil Prabha","Evelyn M M","Fathima Thasleema T E","Greeshma P R",
     "Gulam Muhammed Shafeeq","Habeeba C","Harsha V S","Indu","Ismail","Jabin Ashraf T P","Jamshad",
     "Jaseem Sajjad K","Jasir","Jassim K P","Jithin Devdas","Jithin Raj","Juhina","Kaleem Ahmed","Manish",
@@ -32,10 +32,10 @@ window.REVENIRE = {
     "Neethu N T","Neethu Santosh","Nesva","Netha Hussain","Nikhil M K","Nikitha Ahamed","Nikitha N K",
     "Nimisha P V","Nithya","Nuwais P E","Prathyusha","Rabia","Ramsiya E V","Safna A P","Sai Krishnan",
     "Saify Samad","Sajini","Samily R Nath","Saumya","Shafeeque Ahamed","Shahana M","Shahana P","Shaheen",
-    "Shamna K","Shana Rahman","Shanas K P","Sharafudheen Mammu","Sharmina K T","Sherindas P","Shirin A",
-    "Shruthi S Jayaraj","Siyad Ahammad","Smrithi J P","Sona S","Sona Vijay","Soorya K","Sreedevi",
-    "Sreeshma Varghese","Sruthi Haridas","Sruthi P","Sruthin M","Swathi","Syam","Vaishak V K","Varada",
-    "Varsha S","Varsha V P","Vaseel"
+    "Shamna K","Shanas K P","Sharafudheen Mammu","Sharmina K T","Sherindas P","Shirin A","Shruthi S Jayaraj",
+    "Siyad Ahammad","Smrithi J P","Sona S","Sona Vijay","Soorya K","Sreedevi","Sreeshma Varghese",
+    "Sruthi Haridas","Sruthi P","Sruthin M","Syam","Tarun Luke Simon","Uwais P","Vaishak V K","Varada",
+    "Varsha S","Varsha V P","Vaseel","Vivek"
   ],
 
   /* RSVP-sheet name -> slam book name, where the spelling differs. */
@@ -48,7 +48,7 @@ window.REVENIRE = {
     "Neethu Santosh": "Neethu Santhosh", "Dan Kuriakose": "Dan Faustino Kuriakose", "Indu": "Indu V P",
     "Kaleem Ahmed": "Kaleem Ahammed", "Mohammed Muhsin": "Mohamed Muhsin K", "Nikitha Ahamed": "Nikitha K Ahamed",
     "Syam": "Syam S Kumar", "Vaishak V K": "Vaisakh V K",
-    "Jannat Jalal": "Jannath", "Naseef": "Muhammed Nasweef M", "Shaheen": "Muhammed Shaheen V K", "Sruthin M": "Sruthin S Valsan", "Shruthi S Jayaraj": "Shruthi Jayaraj",
+    "Jannat Jalal": "Jannath", "Naseef": "Muhammed Nasweef M", "Shaheen": "Muhammed Shaheen V K", "Sruthin M": "Sruthin S Valsan", "Shruthi S Jayaraj": "Shruthi Jayaraj", "Aswin K": "Ashwin K",
     "Jithin Devdas": "Jithin Devadas N K", "Swathi": "Swathy Krishnan"
   },
 
