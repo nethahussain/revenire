@@ -17,8 +17,8 @@ window.REVENIRE = {
   venueAddress: "",
   mapUrl: "",
   /* Button under the headline. Leave "" to hide it. Not for the private photo albums. */
-  eventLink: "",
-  eventLinkLabel: "See the event",
+  eventLink: "https://www.youtube.com/watch?v=NdFU2YK9e3s",
+  eventLinkLabel: "Watch the reunion",
   /* The batch and family photo albums are private on purpose: do not put their links here. */
   listAsOf: "10 December 2026",
 

@@ -108,7 +108,8 @@ footer .sig{font-family:var(--font-display);letter-spacing:.16em;color:var(--gol
 .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
 .vid{margin:0;min-width:0}
 .vid figcaption{margin-top:12px;font-size:15px;color:var(--muted)}
-.vid figcaption a{color:var(--gold-2)}
+.vid figcaption a{color:var(--trace)}
+.vid-main{max-width:960px}
 .video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 14px 40px #00000040}
 .video iframe,.video-play{position:absolute;inset:0;width:100%;height:100%;border:0}
 .video-play{padding:0;cursor:pointer;background:#000}

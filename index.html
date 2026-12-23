@@ -99,6 +99,7 @@ a.face:hover span{color:var(--trace)}
   <div class="wrap">
     <a class="brand" href="#top">REVENIRE</a>
     <nav class="nav" aria-label="Sections">
+      <a class="opt" href="#reunion">The reunion</a>
       <a class="opt" href="#moments">Moments</a>
       <a class="opt" href="#convocation">Convocation</a>
       <a class="opt" href="#coming">Guest list</a>
@@ -133,6 +134,24 @@ a.face:hover span{color:var(--trace)}
   <div class="strip" aria-hidden="true">
     <div class="strip-inner"><canvas class="ecg" id="ecg"></canvas><div class="strip-label">II · 25 mm/s · 10 mm/mV · HR 53</div></div>
   </div>
+
+  <section class="block band band-gold" id="reunion">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec">The reunion</h2>
+        <p>Revenire 53 at Kadavu Resort, Saturday 19 December 2026.</p>
+      </div>
+      <figure class="vid vid-main">
+        <div class="video">
+          <button type="button" class="video-play" data-yt="NdFU2YK9e3s" data-title="Revenire 53, the 53rd batch reunion at Kadavu Resort, 19 December 2026" aria-label="Play the reunion video">
+            <img src="https://i.ytimg.com/vi/NdFU2YK9e3s/maxresdefault.jpg" width="1280" height="720" alt="">
+            <span class="video-btn" aria-hidden="true"></span>
+          </button>
+        </div>
+        <figcaption>The full recording, 5 hours 45 minutes, by KL11 TV · <a href="https://www.youtube.com/watch?v=NdFU2YK9e3s" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section class="block" id="moments" style="border-top:0">
     <div class="wrap">
@@ -172,7 +191,7 @@ a.face:hover span{color:var(--trace)}
       </div>
     </div>
     <script>
-      document.querySelectorAll("#convocation .video-play").forEach(function (b) {
+      document.querySelectorAll(".video-play").forEach(function (b) {
         b.addEventListener("click", function () {
           var f = document.createElement("iframe");
           f.src = "https://www.youtube-nocookie.com/embed/" + b.getAttribute("data-yt") + "?autoplay=1&rel=0";
