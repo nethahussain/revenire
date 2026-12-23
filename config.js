@@ -16,8 +16,11 @@ window.REVENIRE = {
   dayVenues: { Saturday: "Kadavu Resort", Sunday: "Saju Hall, Calicut Medical College" },
   venueAddress: "",
   mapUrl: "",
+  /* Button under the headline. Leave "" to hide it. Not for the private photo albums. */
+  eventLink: "",
+  eventLinkLabel: "See the event",
   /* The batch and family photo albums are private on purpose: do not put their links here. */
-  listAsOf: "10 December 2026 (final list)",
+  listAsOf: "10 December 2026",
 
   /* Names only: batchmates from the organisers' "Final Family list of Attendees - REVENIRE 53" sheet (column A). Spouses and children are never listed. */
   coming: [
@@ -53,12 +56,12 @@ window.REVENIRE = {
   },
 
   programme: [
-    { day: "Saturday", time: "2:30 pm", title: "Programme begins", note: "At Kadavu Resort. Please reach by 3 pm." },
-    { day: "Saturday", time: "4 pm", title: "Helium balloon release and group photo", note: "Around 4 to 4:30 pm, in daylight, with Kadavu behind us. Dress code: shades of blue denim, or white." },
+    { day: "Saturday", time: "2:30 pm", title: "Programme begins", note: "At Kadavu Resort." },
+    { day: "Saturday", time: "4 pm", title: "Helium balloon release and group photo", note: "In daylight, with Kadavu behind us, in blue denim and white." },
     { day: "Saturday", time: "Then", title: "Tea and snacks", note: "" },
     { day: "Saturday", time: "Evening", title: "Cultural programmes with running dinner", note: "Songs, dances and ramp walks, kids first." },
     { day: "Saturday", time: "Late", title: "DJ", note: "" },
-    { day: "Saturday", time: "Night", title: "Stay over", note: "For those who have booked a room. Rooms are booked separately." },
+    { day: "Saturday", time: "Night", title: "Stay over", note: "For those who had booked a room." },
     { day: "Sunday",   time: "10 am", title: "Gathering at Saju Hall", note: "In the college, where we sat through our lectures." },
     { day: "Sunday",   time: "Then", title: "Swamiyettan’s tea, and photos in the college garden", note: "One more group photo, this time in college." },
     { day: "Sunday",   time: "Noon", title: "Dispersal", note: "Until the next Revenire." }

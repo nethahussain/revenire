@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Revenire</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Revenire: the reunion of the 53rd MBBS batch, Government Medical College, Kozhikode.">
+<meta name="description" content="Revenire: the reunion of the 53rd MBBS batch, Government Medical College, Kozhikode, held on 19 and 20 December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -21,11 +21,8 @@
 .when .v{font-size:21px;font-weight:600;margin-top:2px}
 .when .s{font-size:15px;color:var(--muted)}
 .tba{color:var(--muted);font-weight:500;font-style:italic}
-.countdown{display:flex;gap:12px;margin-top:14px}
-.cd{min-width:100px;padding:12px 14px 10px;border-radius:12px;background:var(--gold);text-align:center;box-shadow:0 6px 0 #0000002e}
-.cd b{display:block;font-family:var(--font-mono);font-size:42px;line-height:1.1;font-weight:500;color:#1A1222;font-variant-numeric:tabular-nums}
-.cd small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#3E2C14;font-weight:600}
-@media (max-width:600px){.countdown{gap:8px}.cd{flex:1;min-width:0;padding:10px 6px 8px}.cd b{font-size:36px}}
+.done{display:inline-block;margin-top:24px;padding:14px 20px;border-radius:12px;background:var(--gold);color:#1A1222;font-size:18px;line-height:1.45;box-shadow:0 6px 0 #0000002e}
+.done strong{font-weight:600}
 
 .batch{margin:0}
 .batch img{width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;cursor:zoom-in}
@@ -104,10 +101,10 @@ a.face:hover span{color:var(--trace)}
     <nav class="nav" aria-label="Sections">
       <a class="opt" href="#moments">Moments</a>
       <a class="opt" href="#convocation">Convocation</a>
-      <a class="opt" href="#coming">Who's coming</a>
+      <a class="opt" href="#coming">Guest list</a>
       <a href="slambook.html">Slam book</a>
       <a class="opt" href="#programme">Programme</a>
-      <a class="opt" href="#join">Good to know</a>
+      <a class="opt" href="#join">Photos</a>
     </nav>
   </div>
 </header>
@@ -118,10 +115,12 @@ a.face:hover span{color:var(--trace)}
     <div class="eyebrow">53rd MBBS Batch · Government Medical College, Kozhikode</div>
     <h1 class="display">REVENIR<span>E</span></h1>
     <div class="gloss"><span><em>Revenire</em> means “to come back”.</span></div>
+    <div class="done"><strong>We came back.</strong> <span>The reunion is over. Thank you, Batch 53, and everyone who made it happen.</span></div>
+    <div class="row" id="event-link" style="margin-top:20px" hidden></div>
     <div class="when">
-      <div><div class="k">When</div><div class="v" id="f-date"></div><div class="s" id="f-date-note"></div><div class="countdown" id="countdown" hidden></div></div>
+      <div><div class="k">When</div><div class="v" id="f-date"></div><div class="s" id="f-date-note"></div></div>
       <div><div class="k">Where</div><div class="v" id="f-venue"></div><div class="s" id="f-venue-note">Kozhikode, where it all started in 2009.</div></div>
-      <div><div class="k">Who</div><div class="v">All of Batch 53</div><div class="s">Family welcome.</div></div>
+      <div><div class="k">Who</div><div class="v">Batch 53</div><div class="s">With our families.</div></div>
     </div>
   </div>
 
@@ -190,7 +189,7 @@ a.face:hover span{color:var(--trace)}
   <section class="block band band-crimson" id="coming">
     <div class="wrap">
       <div class="sec-head">
-        <div class="count"><b id="n-coming">0</b><span>batchmates have said yes</span></div>
+        <div class="count"><b id="n-coming">0</b><span>batchmates on the final guest list</span></div>
         <p>Tap a face to read their page from the slam book.</p>
       </div>
       <div class="faces" id="faces"></div>
@@ -221,7 +220,7 @@ a.face:hover span{color:var(--trace)}
     <div class="wrap">
       <div class="sec-head">
         <h2 class="sec">Programme</h2>
-        <p>Two days, two places: an evening at Kadavu, then a morning back in college.</p>
+        <p>The plan for our two days: an evening at Kadavu, then a morning back in college.</p>
       </div>
       <div class="days" id="days"></div>
     </div>
@@ -229,31 +228,11 @@ a.face:hover span{color:var(--trace)}
 
   <section class="block band band-teal" id="join">
     <div class="wrap">
-      <div class="sec-head"><h2 class="sec">Good to know</h2><p>From the organisers, on the batch WhatsApp group.</p></div>
+      <div class="sec-head"><h2 class="sec">Photos from the reunion</h2></div>
       <div class="cards">
         <div class="card">
-          <h3>Dress code</h3>
-          <p>Saturday: shades of blue denim, or white. We take the big group photo that afternoon, so please wear it.</p>
-        </div>
-        <div class="card">
-          <h3>Reach by 3 pm</h3>
-          <p>The group photo is planned for around 4 to 4:30 pm, in daylight at Kadavu. Come by 3 pm so there is time to settle in first.</p>
-        </div>
-        <div class="card">
-          <h3>Where to stay</h3>
-          <p>Rooms are not part of the programme: book your own if you want to stay over. Kadavu has rooms, and there are two hotels just outside the Kadavu gate, White Suite Hotel and Nexstay Rivermouth International.</p>
-        </div>
-        <div class="card">
-          <h3>Reunion kit</h3>
-          <p>Everyone attending gets a batch T-shirt and a souvenir. Can’t make it but would like the kit? Tell the organisers on the batch group.</p>
-        </div>
-        <div class="card">
-          <h3>On stage</h3>
-          <p>Songs, a medley, duets, group dances, a kids’ ramp walk and a batch ramp walk, with the kids’ items first. Want to join in? Tell the organisers soon.</p>
-        </div>
-        <div class="card">
-          <h3>Photos, old and new</h3>
-          <p>Hostel rooms, college day, tours, the farewell, and a recent one of you and your family. The organisers have shared the photo albums on the batch WhatsApp group. Add yours there, and we will show them on the big screen.</p>
+          <h3>Share yours</h3>
+          <p>If you have photos or videos from the two days, please add them to the albums the organisers shared on the batch WhatsApp group, so that everyone has them.</p>
         </div>
       </div>
     </div>
@@ -278,15 +257,8 @@ a.face:hover span{color:var(--trace)}
   $('f-venue').innerHTML = C.venue ? R.esc(C.venue) : TBA;
   if (C.venueNote) $('f-venue-note').textContent = C.venueNote;
   if (C.dateNote) $('f-date-note').textContent = C.dateNote;
-  const start = C.dateISO ? new Date(C.dateISO) : null;
-  if (start && !isNaN(start)) {
-    const box = $('countdown'); box.hidden = false;
-    const tick = () => { const ms = start - new Date();
-      if (ms <= 0) { box.innerHTML = '<div class="cd"><b>Now</b><small>Welcome back</small></div>'; return; }
-      const d = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24, m = Math.floor(ms/6e4)%60;
-      box.innerHTML = [[d,'days'],[h,'hours'],[m,'min']].map(([n,l]) => `<div class="cd"><b>${String(n).padStart(2,'0')}</b><small>${l}</small></div>`).join(''); };
-    tick(); setInterval(tick, 30000);
-  }
+  if (C.eventLink) { const e = $('event-link'); e.hidden = false;
+    e.innerHTML = `<a class="btn btn-primary" href="${R.esc(C.eventLink)}" target="_blank" rel="noopener">${R.esc(C.eventLinkLabel || 'See the event')}</a>`; }
 
   R.ecg($('ecg'));
   $('batch-img').addEventListener('click', () => R.lightbox(['gallery/batch.webp'], 0));
@@ -306,7 +278,7 @@ a.face:hover span{color:var(--trace)}
     const inner = pic + `<span>${R.esc(n)}</span>`;
     return p ? `<a class="face" href="slambook.html#${p.slug}">${inner}</a>` : `<div class="face">${inner}</div>`;
   }).join('');
-  $('as-of').textContent = 'From the guest list as of ' + (C.listAsOf || 'recently') + '. Only names are shown here.';
+  $('as-of').textContent = 'From the organisers’ list of ' + C.listAsOf + '. Only names are shown here.';
 
   // Slam book snippets: the opening lines of every page, shuffled for each visitor, slide to see more
   const snips = P.filter(p => p.text.length).map(p => {
