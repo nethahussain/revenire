@@ -102,6 +102,7 @@ a.face:hover span{color:var(--trace)}
       <a class="opt" href="#reunion">The reunion</a>
       <a class="opt" href="#moments">Moments</a>
       <a class="opt" href="#convocation">Convocation</a>
+      <a class="opt" href="#films">Our film</a>
       <a class="opt" href="#coming">Guest list</a>
       <a href="slambook.html">Slam book</a>
       <a class="opt" href="#programme">Programme</a>
@@ -191,18 +192,49 @@ a.face:hover span{color:var(--trace)}
       </div>
     </div>
     <script>
-      document.querySelectorAll(".video-play").forEach(function (b) {
-        b.addEventListener("click", function () {
-          var f = document.createElement("iframe");
-          f.src = "https://www.youtube-nocookie.com/embed/" + b.getAttribute("data-yt") + "?autoplay=1&rel=0";
-          f.title = b.getAttribute("data-title");
-          f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-          f.referrerPolicy = "strict-origin-when-cross-origin";
-          f.allowFullscreen = true;
-          var box = b.parentNode; box.textContent = ""; box.appendChild(f);
-        });
+      document.addEventListener("click", function (e) {
+        var b = e.target.closest && e.target.closest(".video-play"); if (!b) return;
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + b.getAttribute("data-yt") + "?autoplay=1&rel=0";
+        f.title = b.getAttribute("data-title");
+        f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        f.referrerPolicy = "strict-origin-when-cross-origin";
+        f.allowFullscreen = true;
+        var box = b.parentNode; box.textContent = ""; box.appendChild(f);
       });
     </script>
+  </section>
+
+  <section class="block" id="films" style="border-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec">Our film</h2>
+        <p>Made by the batch, and screened at our graduation.</p>
+      </div>
+      <div class="film">
+        <figure class="vid">
+          <div class="video">
+            <button type="button" class="video-play" data-yt="rlez8vWPVcY" data-title="Insight, a short film by the 53rd batch, Calicut Medical College" aria-label="Play the short film Insight">
+              <img src="https://i.ytimg.com/vi/rlez8vWPVcY/sddefault.jpg" width="640" height="480" loading="lazy" alt="">
+              <span class="video-btn" aria-hidden="true"></span>
+            </button>
+          </div>
+          <figcaption>Malayalam, 23 minutes · <a href="https://www.youtube.com/watch?v=rlez8vWPVcY" target="_blank" rel="noopener">Watch on YouTube</a></figcaption>
+        </figure>
+        <div class="film-text">
+          <h3>Insight</h3>
+          <p>An easy-going house surgeon, “Bro”, wakes up to a new roommate who calls himself “Dude”. As they become friends, Dude shows him what is really going on around them in the hospital: a satire on how doctors treat their patients, and a reminder to treat the patient, not the disease.</p>
+          <dl>
+            <div><dt>Story, screenplay and direction</dt><dd>Kaleem Ahmed, Minhaj Mammadu</dd></div>
+            <div><dt>Camera</dt><dd>Muhammed Nasweef</dd></div>
+            <div><dt>Associate director</dt><dd>Muhammed Nihad</dd></div>
+            <div><dt>Casting</dt><dd>Jasir Usman, Kavya</dd></div>
+            <div><dt>Art direction</dt><dd>Abhinav Chandran</dd></div>
+            <div><dt>Narration</dt><dd>Vaishak Krishnan</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="block band band-crimson" id="coming">

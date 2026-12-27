@@ -51,7 +51,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav{display:flex;gap:18px;flex-wrap:wrap}
 .nav a{color:#D8E6E4;text-decoration:none;font-size:14px;font-weight:500}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--gold-2)}
-@media (max-width:700px){
+@media (max-width:860px){
   /* phones: keep every menu link, in one row that scrolls sideways */
   .top .wrap{gap:14px;padding-block:10px}
   .nav{flex:1;min-width:0;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
@@ -120,3 +120,13 @@ footer .sig{font-family:var(--font-display);letter-spacing:.16em;color:var(--gol
 .video-play:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px}
 @media (max-width:560px){.video{border-radius:10px}.video-btn{width:64px;height:64px;margin:-32px 0 0 -32px}.video-btn::after{left:26px;top:20px;border-width:12px 0 12px 20px}}
 @media (prefers-reduced-motion:reduce){.video-btn{transition:none}}
+
+/* Our film: video beside its story and credits */
+.film{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:start}
+.film-text{display:grid;gap:14px}
+.film-text h3{font-family:var(--font-display);font-size:28px;font-weight:700;letter-spacing:.04em;line-height:1.15}
+.film-text p{line-height:1.6}
+.film-text dl{margin:4px 0 0;display:grid;gap:8px}
+.film-text dt{font-size:13.5px;color:var(--muted)}
+.film-text dd{margin:0;font-weight:500}
+@media (max-width:860px){.film{grid-template-columns:minmax(0,1fr);gap:24px}}
