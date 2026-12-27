@@ -130,3 +130,6 @@ footer .sig{font-family:var(--font-display);letter-spacing:.16em;color:var(--gol
 .film-text dt{font-size:13.5px;color:var(--muted)}
 .film-text dd{margin:0;font-weight:500}
 @media (max-width:860px){.film{grid-template-columns:minmax(0,1fr);gap:24px}}
+.film-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:44px;max-width:900px}
+.film-more video{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#000;border-radius:14px;box-shadow:0 10px 28px #00000033}
+.film-more figcaption strong{display:block;font-size:18px;font-weight:600;color:var(--ink)}
